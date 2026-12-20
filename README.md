@@ -68,6 +68,6 @@ database migrations.
 
 ## License
 
-This project is licensed under the PolyForm Noncommercial License 1.0.0. It is
+This project is licensed under the **PolyForm Noncommercial License 1.0.0 + No Claude Exclusion** (`LicenseRef-PolyForm-NC-1.0.0-No-Claude`, see [`LICENSE`](LICENSE)). Excludes Anthropic, Claude, and Claude Code. It is
 source-available for noncommercial use and is not licensed for direct commercial
 use.
